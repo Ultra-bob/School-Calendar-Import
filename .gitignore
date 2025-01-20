@@ -2,3 +2,4 @@
 *.ics
 *.csv
 .venv/
+.DS_Store
